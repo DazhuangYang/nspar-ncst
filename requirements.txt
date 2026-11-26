@@ -1,0 +1,18 @@
+# Install PyTorch 2.1.2+cu118 and torchvision 0.16.2+cu118 first (see README).
+# The renderer also builds against tiny-cuda-nn at the revision listed there.
+numpy==1.24.4
+scipy==1.10.1
+opencv-python==4.10.0.84
+OpenEXR==3.3.2
+open3d==0.18.0
+matplotlib==3.7.5
+scikit-image==0.21.0
+pandas==2.0.3
+PyYAML==6.0.2
+tqdm==4.67.1
+colorama==0.4.6
+tensorboard==2.14.0
+kornia==0.7.3
+einops==0.8.0
+mathutils==2.81.2
+torch-scatter==2.1.2

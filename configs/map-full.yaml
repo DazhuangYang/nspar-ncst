@@ -1,0 +1,44 @@
+cam:
+  H: 720
+  W: 1280
+  cx: 640.0
+  cy: 360.0
+  depth_scale: 100.0
+  fx: 420.0
+  fy: 420.0
+data:
+  blur_length: null
+  blur_source: auto
+  input: null
+  occlusion_percent: 0
+  output: ../output/run
+device: cuda
+mapping:
+  BA: false
+  ckpt_freq: 500
+  decoder_lr: 0.0003
+  every_frame: 5
+  full_sequence: true
+  iters: 1000
+  iters1: 1500
+  keyframe_every: 35
+  lr_factor: 2
+  lr_factor1: 5
+  pixels: 5000
+  update_interval: 15
+  use_gt_pose: false
+  vis_freq: 1
+  vis_inside_freq: 300
+  visualize_iterations: false
+  w_color_loss: 0.5
+  win_size: 5
+model:
+  encoder: resnet34
+  encoder_weights: null
+  feature_projection: true
+tracking:
+  ig_edge_H: 0
+  ig_edge_W: 0
+  iters: 150
+  lr: 0.002
+  pixels: 5000

@@ -169,3 +169,25 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Local RGB-D inputs, trained models, and per-run output
+/data/
+/datasets/
+/weights/
+/output/
+/runs/
+/log/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.ply
+events.out.tfevents.*
+*.o
+.ninja_*
+.env.*
+!.env.example
+*.local.yaml
+.idea/
+.vscode/
+.DS_Store

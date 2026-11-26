@@ -1,0 +1,45 @@
+# Use the recorded blur-50 RGB when supplied, or clean RGB for a raw sequence.
+device: cuda
+data:
+  input: null
+  output: output/run
+  blur_length: null
+  blur_source: auto
+  occlusion_percent: 0
+model:
+  encoder: resnet34
+  encoder_weights: null
+  feature_projection: true
+cam:
+  H: 720
+  W: 1280
+  fx: 420.0
+  fy: 420.0
+  cx: 640.0
+  cy: 360.0
+  depth_scale: 100.0
+# Set bound in the scene's cam_info.yaml, in metres in the reconstruction axes.
+tracking:
+  lr: 0.002
+  iters: 150
+  ig_edge_W: 0
+  ig_edge_H: 0
+  pixels: 5000
+mapping:
+  every_frame: 5
+  keyframe_every: 35
+  ckpt_freq: 500
+  w_color_loss: 0.5
+  iters: 1000
+  iters1: 1500
+  BA: false
+  win_size: 5
+  pixels: 5000
+  decoder_lr: 0.002
+  lr_factor: 2
+  lr_factor1: 5
+  update_interval: 15
+  use_gt_pose: false
+  visualize_iterations: false
+  vis_freq: 1
+  vis_inside_freq: 300
